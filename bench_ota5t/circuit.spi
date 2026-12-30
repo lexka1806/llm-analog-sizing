@@ -1,0 +1,11 @@
+* OTA 5T, SKY130. NMOS LVT input pair, PMOS self-cascode load (regular + LVT, shared gate).
+.subckt ota_5t vss ibias vdd vinn vinp vout
+XB  ibias ibias vss vss sky130_fd_pr__nfet_01v8_lvt l=1.0 w=20 nf=4
+XT  s     ibias vss vss sky130_fd_pr__nfet_01v8_lvt l=1.0 w=76 nf=16
+X1  x     vinp  s   vss sky130_fd_pr__nfet_01v8_lvt l=1.5 w=80 nf=16
+X2  vout  vinn  s   vss sky130_fd_pr__nfet_01v8_lvt l=1.5 w=80 nf=16
+X3A m3 x vdd vdd sky130_fd_pr__pfet_01v8 l=0.5 w=70 nf=14
+X3B x x m3 vdd sky130_fd_pr__pfet_01v8_lvt l=0.5 w=80 nf=16
+X4A m4 x vdd vdd sky130_fd_pr__pfet_01v8 l=0.5 w=70 nf=14
+X4B vout x m4 vdd sky130_fd_pr__pfet_01v8_lvt l=0.5 w=80 nf=16
+.ends ota_5t

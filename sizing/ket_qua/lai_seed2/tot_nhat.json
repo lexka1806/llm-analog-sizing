@@ -1,0 +1,81 @@
+{
+ "chi_tieu": {
+  "a0_db": 43.5,
+  "ugb": 20000000.0,
+  "pm": 60.0
+ },
+ "goc": [
+  "tt",
+  "ss",
+  "ff",
+  "sf",
+  "fs"
+ ],
+ "pop": 20,
+ "gen": 40,
+ "seed": 2,
+ "khoi_dau": {
+  "file": "ket_qua/llm/nhat_ky.csv",
+  "so_thiet_ke_llm": 17,
+  "so_ngau_nhien": 3
+ },
+ "DE": {
+  "so_thiet_ke": 800,
+  "so_mo_phong": 4000,
+  "giay": 71.3,
+  "tot_nhat": {
+   "stt": 793,
+   "phuong_phap": "DE",
+   "so_mo_phong": 3965,
+   "Win": 30.0,
+   "Lin": 2.0,
+   "Wload": 30.0,
+   "Lload": 0.9204,
+   "Wbias": 1.778,
+   "Wtail": 19.81,
+   "Ibias": 0.8595,
+   "xau_nhat_p_uw": 26.69948,
+   "xau_nhat_a0_db": 43.5208,
+   "xau_nhat_ugb": 20045800.0,
+   "xau_nhat_pm": 75.2306,
+   "dat": true
+  },
+  "tung_goc": {
+   "tt": {
+    "p_uw": 25.24359,
+    "a0_db": 43.7554,
+    "ugb": 20873000.0,
+    "ph_ugb": -104.368,
+    "pm": 75.6324
+   },
+   "ss": {
+    "p_uw": 26.38513,
+    "a0_db": 43.7072,
+    "ugb": 21254100.0,
+    "ph_ugb": -104.345,
+    "pm": 75.655
+   },
+   "ff": {
+    "p_uw": 24.08661,
+    "a0_db": 43.7819,
+    "ugb": 20386500.0,
+    "ph_ugb": -104.437,
+    "pm": 75.5628
+   },
+   "sf": {
+    "p_uw": 23.68561,
+    "a0_db": 43.5208,
+    "ugb": 20045800.0,
+    "ph_ugb": -104.769,
+    "pm": 75.2306
+   },
+   "fs": {
+    "p_uw": 26.69948,
+    "a0_db": 43.8868,
+    "ugb": 21470200.0,
+    "ph_ugb": -104.027,
+    "pm": 75.9728
+   }
+  }
+ }
+}

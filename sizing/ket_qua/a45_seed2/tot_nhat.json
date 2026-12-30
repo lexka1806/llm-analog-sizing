@@ -1,0 +1,23 @@
+{
+ "chi_tieu": {
+  "a0_db": 45.0,
+  "ugb": 20000000.0,
+  "pm": 60.0
+ },
+ "goc": [
+  "tt",
+  "ss",
+  "ff",
+  "sf",
+  "fs"
+ ],
+ "pop": 20,
+ "gen": 40,
+ "seed": 2,
+ "DE": {
+  "so_thiet_ke": 800,
+  "so_mo_phong": 4000,
+  "giay": 69.7,
+  "tot_nhat": null
+ }
+}

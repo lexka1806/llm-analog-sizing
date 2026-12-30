@@ -1,0 +1,26 @@
+{
+ "che_do": "FDDE",
+ "seed": 3,
+ "pop": 20,
+ "gen": 100,
+ "so_mo_phong": 10100,
+ "giay": 153.7,
+ "lan_dau_dat_sau": 2285,
+ "tot_nhat": {
+  "stt": 1837,
+  "phuong_phap": "FDDE",
+  "so_mo_phong": 9185,
+  "Win": 29.68,
+  "Lin": 2.0,
+  "Wload": 18.76,
+  "Lload": 1.526,
+  "Wbias": 1.989,
+  "Wtail": 10.15,
+  "Ibias": 2.219,
+  "xau_nhat_p_uw": 29.0205,
+  "xau_nhat_a0_db": 43.6526,
+  "xau_nhat_ugb": 20218600.0,
+  "xau_nhat_pm": 72.7785,
+  "dat": true
+ }
+}

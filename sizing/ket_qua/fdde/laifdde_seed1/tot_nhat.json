@@ -1,0 +1,27 @@
+{
+ "che_do": "FDDE+khởi đầu tác tử",
+ "khoi_dau": "ket_qua/llm/nhat_ky.csv",
+ "seed": 1,
+ "pop": 20,
+ "gen": 100,
+ "so_mo_phong": 10100,
+ "giay": 232.3,
+ "lan_dau_dat_sau": 30,
+ "tot_nhat": {
+  "stt": 1532,
+  "phuong_phap": "FDDE+khởi đầu tác tử",
+  "so_mo_phong": 7660,
+  "Win": 30.0,
+  "Lin": 2.0,
+  "Wload": 27.18,
+  "Lload": 0.9277,
+  "Wbias": 1.948,
+  "Wtail": 20.0,
+  "Ibias": 0.9303,
+  "xau_nhat_p_uw": 26.4899,
+  "xau_nhat_a0_db": 43.5086,
+  "xau_nhat_ugb": 20021100.0,
+  "xau_nhat_pm": 75.6877,
+  "dat": true
+ }
+}

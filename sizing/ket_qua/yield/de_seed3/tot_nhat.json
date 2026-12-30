@@ -1,0 +1,34 @@
+{
+ "chi_tieu": {
+  "a0_db": 43.5,
+  "ugb": 20000000.0,
+  "pm": 60.0
+ },
+ "k_sigma": 3.0,
+ "n_mc": 16,
+ "seed": 3,
+ "khoi_dau": null,
+ "so_thiet_ke": 800,
+ "so_mo_phong": 6880,
+ "giay": 114.1,
+ "lan_dau_dat_sau": 816,
+ "tot_nhat": {
+  "stt": 569,
+  "nhan": "DE",
+  "so_mo_phong": 4372,
+  "Win": 29.85,
+  "Lin": 1.652,
+  "Wload": 4.079,
+  "Lload": 1.768,
+  "Wbias": 1.784,
+  "Wtail": 22.88,
+  "Ibias": 0.8612,
+  "Lm": 3.667,
+  "xau_nhat_p_uw": 28.01911,
+  "xau_nhat_a0_db": 44.8571,
+  "xau_nhat_ugb": 21254500.0,
+  "xau_nhat_pm": 75.7871,
+  "sigma_ugb_sf": 0.017575192983049014,
+  "dat": true
+ }
+}

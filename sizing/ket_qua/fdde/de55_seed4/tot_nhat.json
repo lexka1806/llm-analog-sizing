@@ -1,0 +1,26 @@
+{
+ "che_do": "DE(F=0.5,CR=0.5)",
+ "seed": 4,
+ "pop": 20,
+ "gen": 100,
+ "so_mo_phong": 10100,
+ "giay": 157.2,
+ "lan_dau_dat_sau": 2170,
+ "tot_nhat": {
+  "stt": 1944,
+  "phuong_phap": "DE(F=0.5,CR=0.5)",
+  "so_mo_phong": 9720,
+  "Win": 30.0,
+  "Lin": 1.972,
+  "Wload": 24.71,
+  "Lload": 1.466,
+  "Wbias": 2.109,
+  "Wtail": 19.56,
+  "Ibias": 1.091,
+  "xau_nhat_p_uw": 27.85348,
+  "xau_nhat_a0_db": 43.8587,
+  "xau_nhat_ugb": 20186300.0,
+  "xau_nhat_pm": 71.725,
+  "dat": true
+ }
+}

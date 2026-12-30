@@ -1,0 +1,98 @@
+{
+ "chi_tieu": {
+  "a0_db": 40.0,
+  "ugb": 10000000.0,
+  "pm": 60.0
+ },
+ "goc": [
+  "tt",
+  "ss",
+  "ff",
+  "sf",
+  "fs"
+ ],
+ "pop": 20,
+ "gen": 40,
+ "seed": 3,
+ "DE": {
+  "so_thiet_ke": 800,
+  "so_mo_phong": 4000,
+  "giay": 84.9,
+  "tot_nhat": {
+   "stt": 717,
+   "phuong_phap": "DE",
+   "so_mo_phong": 3585,
+   "Win": 29.25,
+   "Lin": 1.307,
+   "Wload": 3.18,
+   "Lload": 1.03,
+   "Wbias": 3.03,
+   "Wtail": 19.21,
+   "Ibias": 0.6872,
+   "xau_nhat_p_uw": 12.09503,
+   "xau_nhat_a0_db": 41.2983,
+   "xau_nhat_ugb": 10211500.0,
+   "xau_nhat_pm": 84.00579,
+   "dat": true
+  },
+  "tung_goc": {
+   "tt": {
+    "p_uw": 11.5841,
+    "a0_db": 42.2407,
+    "ugb": 10582200.0,
+    "ph_ugb": -95.8477,
+    "pm": 84.15226
+   },
+   "ss": {
+    "p_uw": 12.00307,
+    "a0_db": 41.9588,
+    "ugb": 10787200.0,
+    "ph_ugb": -95.9942,
+    "pm": 84.00579
+   },
+   "ff": {
+    "p_uw": 11.15456,
+    "a0_db": 42.4611,
+    "ugb": 10339900.0,
+    "ph_ugb": -95.7618,
+    "pm": 84.23821
+   },
+   "sf": {
+    "p_uw": 11.01907,
+    "a0_db": 41.2983,
+    "ugb": 10211500.0,
+    "ph_ugb": -95.985,
+    "pm": 84.01498
+   },
+   "fs": {
+    "p_uw": 12.09503,
+    "a0_db": 42.8059,
+    "ugb": 10851400.0,
+    "ph_ugb": -95.7744,
+    "pm": 84.22555
+   }
+  }
+ },
+ "ngau_nhien": {
+  "so_thiet_ke": 800,
+  "so_mo_phong": 4000,
+  "giay": 67.0,
+  "tot_nhat": {
+   "stt": 126,
+   "phuong_phap": "ngau_nhien",
+   "so_mo_phong": 630,
+   "Win": 27.44,
+   "Lin": 1.451,
+   "Wload": 9.636,
+   "Lload": 0.6245,
+   "Wbias": 2.604,
+   "Wtail": 8.17,
+   "Ibias": 2.565,
+   "xau_nhat_p_uw": 20.92013,
+   "xau_nhat_a0_db": 41.512,
+   "xau_nhat_ugb": 15233800.0,
+   "xau_nhat_pm": 83.5964,
+   "dat": true
+  }
+ }
+}

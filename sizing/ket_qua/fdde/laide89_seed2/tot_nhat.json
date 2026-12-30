@@ -1,0 +1,27 @@
+{
+ "che_do": "DE(F=0.8,CR=0.9)+khởi đầu tác tử",
+ "khoi_dau": "ket_qua/llm/nhat_ky.csv",
+ "seed": 2,
+ "pop": 20,
+ "gen": 100,
+ "so_mo_phong": 10100,
+ "giay": 337.3,
+ "lan_dau_dat_sau": 30,
+ "tot_nhat": {
+  "stt": 1594,
+  "phuong_phap": "DE(F=0.8,CR=0.9)+khởi đầu tác tử",
+  "so_mo_phong": 7970,
+  "Win": 30.0,
+  "Lin": 2.0,
+  "Wload": 30.0,
+  "Lload": 0.9095,
+  "Wbias": 2.051,
+  "Wtail": 20.0,
+  "Ibias": 0.985,
+  "xau_nhat_p_uw": 26.56103,
+  "xau_nhat_a0_db": 43.5008,
+  "xau_nhat_ugb": 20000100.0,
+  "xau_nhat_pm": 75.339,
+  "dat": true
+ }
+}
